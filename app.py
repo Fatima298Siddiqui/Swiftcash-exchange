@@ -126,7 +126,7 @@ def evaluate_and_auction(inv: dict, n_bidders: int = 8):
 
     fee_usd = round(net_unpaid * winning_apr * term_fraction, 2)
     payout_usd = round(net_unpaid - fee_usd, 2)
-    bank_fee_usd = round(net_unpaid * 0.035 * (inv["payment_terms_days"] / 60.0), 2)
+    bank_fee_usd = round(net_unpaid * 0.048 * (inv["payment_terms_days"] / 60.0), 2)
     savings_usd = round(bank_fee_usd - fee_usd, 2)
 
     return {
